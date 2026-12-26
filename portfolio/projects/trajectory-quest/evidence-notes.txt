@@ -1,0 +1,8 @@
+Source narrative: نسخه کامل پروژه فیزیک.docx, chapters 1–9 and 23–24.
+Visual updates: ui-design/continuation-state-2026-11-24.json and aircraft-v2-handoff.json.
+Before/after: same main-menu frame 2:265, earlier and revised aircraft.
+All images are design evidence, not usability-test observations.
+No contact details, employer, duration, participant count or business metrics were invented.
+Figma file: https://www.figma.com/design/SU4DYlfmFz5qdrFVJonnyO
+Tabler icons: MIT licence enclosed.
+No external photographs or competitor artwork included.

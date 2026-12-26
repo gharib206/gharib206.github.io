@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# Block admin/internal paths if added later
+Disallow: /api/
+
+Sitemap: https://gharib206.github.io/sitemap.xml
