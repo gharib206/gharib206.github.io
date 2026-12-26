@@ -1,0 +1,6 @@
+:HL["/_next/static/chunks/54d39df20f8a1a0a.css","style"]
+:HL["/_next/static/chunks/d7a9a9004d1e9f84.css","style"]
+:HL["/_next/static/chunks/faabcef108d51f2c.css","style"]
+:HL["/featured/botmaker.svg","image"]
+:HL["/featured/botdesk.svg","image"]
+0:{"buildId":"n7-gRCmDzpdgzStUyxMps","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"(fa)","paramType":null,"paramKey":"(fa)","hasRuntimePrefetch":false,"slots":{"children":{"name":"fa","paramType":null,"paramKey":"fa","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":true}},"isRootLayout":false}},"isRootLayout":false},"staleTime":300}

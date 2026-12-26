@@ -1,174 +1,687 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 <url>
 <loc>https://gharib206.github.io/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/" />
+</url>
+<url>
+<loc>https://gharib206.github.io/fa/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/" />
 </url>
 <url>
 <loc>https://gharib206.github.io/work/design/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/design/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/design/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/design/" />
+</url>
+<url>
+<loc>https://gharib206.github.io/fa/work/design/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/design/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/design/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/design/" />
 </url>
 <url>
 <loc>https://gharib206.github.io/work/film/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/film/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/film/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/film/" />
+</url>
+<url>
+<loc>https://gharib206.github.io/fa/work/film/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/film/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/film/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/film/" />
 </url>
 <url>
 <loc>https://gharib206.github.io/resume/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/resume/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/resume/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/resume/" />
+</url>
+<url>
+<loc>https://gharib206.github.io/fa/resume/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/resume/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/resume/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/resume/" />
 </url>
 <url>
 <loc>https://gharib206.github.io/work/boks-clips/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/boks-clips/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/boks-clips/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/boks-clips/" />
+</url>
+<url>
+<loc>https://gharib206.github.io/fa/work/boks-clips/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/boks-clips/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/boks-clips/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/boks-clips/" />
 </url>
 <url>
 <loc>https://gharib206.github.io/work/loihub-motion-graphics/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/loihub-motion-graphics/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/loihub-motion-graphics/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/loihub-motion-graphics/" />
+</url>
+<url>
+<loc>https://gharib206.github.io/fa/work/loihub-motion-graphics/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/loihub-motion-graphics/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/loihub-motion-graphics/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/loihub-motion-graphics/" />
 </url>
 <url>
 <loc>https://gharib206.github.io/work/culture-of-uramanat/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/culture-of-uramanat/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/culture-of-uramanat/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/culture-of-uramanat/" />
+</url>
+<url>
+<loc>https://gharib206.github.io/fa/work/culture-of-uramanat/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/culture-of-uramanat/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/culture-of-uramanat/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/culture-of-uramanat/" />
 </url>
 <url>
 <loc>https://gharib206.github.io/work/ifer-design-in-motion/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/ifer-design-in-motion/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/ifer-design-in-motion/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/ifer-design-in-motion/" />
+</url>
+<url>
+<loc>https://gharib206.github.io/fa/work/ifer-design-in-motion/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/ifer-design-in-motion/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/ifer-design-in-motion/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/ifer-design-in-motion/" />
 </url>
 <url>
 <loc>https://gharib206.github.io/work/geris-game/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/geris-game/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/geris-game/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/geris-game/" />
+</url>
+<url>
+<loc>https://gharib206.github.io/fa/work/geris-game/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/geris-game/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/geris-game/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/geris-game/" />
 </url>
 <url>
 <loc>https://gharib206.github.io/work/100-seconds/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/100-seconds/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/100-seconds/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/100-seconds/" />
+</url>
+<url>
+<loc>https://gharib206.github.io/fa/work/100-seconds/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/100-seconds/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/100-seconds/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/100-seconds/" />
 </url>
 <url>
 <loc>https://gharib206.github.io/work/documenting-javanroud/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/documenting-javanroud/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/documenting-javanroud/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/documenting-javanroud/" />
+</url>
+<url>
+<loc>https://gharib206.github.io/fa/work/documenting-javanroud/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/documenting-javanroud/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/documenting-javanroud/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/documenting-javanroud/" />
 </url>
 <url>
 <loc>https://gharib206.github.io/work/bluetooth/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/bluetooth/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/bluetooth/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/bluetooth/" />
+</url>
+<url>
+<loc>https://gharib206.github.io/fa/work/bluetooth/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/bluetooth/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/bluetooth/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/bluetooth/" />
 </url>
 <url>
 <loc>https://gharib206.github.io/work/smart-carpet-concept/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/smart-carpet-concept/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/smart-carpet-concept/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/smart-carpet-concept/" />
+</url>
+<url>
+<loc>https://gharib206.github.io/fa/work/smart-carpet-concept/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/smart-carpet-concept/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/smart-carpet-concept/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/smart-carpet-concept/" />
 </url>
 <url>
 <loc>https://gharib206.github.io/work/stop-motion/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/stop-motion/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/stop-motion/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/stop-motion/" />
+</url>
+<url>
+<loc>https://gharib206.github.io/fa/work/stop-motion/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/stop-motion/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/stop-motion/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/stop-motion/" />
 </url>
 <url>
 <loc>https://gharib206.github.io/work/motion-graphics-industrial-design/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/motion-graphics-industrial-design/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/motion-graphics-industrial-design/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/motion-graphics-industrial-design/" />
+</url>
+<url>
+<loc>https://gharib206.github.io/fa/work/motion-graphics-industrial-design/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/motion-graphics-industrial-design/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/motion-graphics-industrial-design/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/motion-graphics-industrial-design/" />
 </url>
 <url>
 <loc>https://gharib206.github.io/work/foodfun/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/foodfun/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/foodfun/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/foodfun/" />
+</url>
+<url>
+<loc>https://gharib206.github.io/fa/work/foodfun/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/foodfun/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/foodfun/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/foodfun/" />
 </url>
 <url>
 <loc>https://gharib206.github.io/work/smart-planter/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/smart-planter/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/smart-planter/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/smart-planter/" />
+</url>
+<url>
+<loc>https://gharib206.github.io/fa/work/smart-planter/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/smart-planter/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/smart-planter/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/smart-planter/" />
 </url>
 <url>
 <loc>https://gharib206.github.io/work/boks/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/boks/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/boks/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/boks/" />
+</url>
+<url>
+<loc>https://gharib206.github.io/fa/work/boks/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/boks/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/boks/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/boks/" />
 </url>
 <url>
 <loc>https://gharib206.github.io/work/loihub/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/loihub/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/loihub/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/loihub/" />
+</url>
+<url>
+<loc>https://gharib206.github.io/fa/work/loihub/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/loihub/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/loihub/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/loihub/" />
 </url>
 <url>
 <loc>https://gharib206.github.io/work/mentorun-studio/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/mentorun-studio/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/mentorun-studio/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/mentorun-studio/" />
+</url>
+<url>
+<loc>https://gharib206.github.io/fa/work/mentorun-studio/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/mentorun-studio/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/mentorun-studio/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/mentorun-studio/" />
 </url>
 <url>
 <loc>https://gharib206.github.io/work/gelimo/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/gelimo/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/gelimo/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/gelimo/" />
+</url>
+<url>
+<loc>https://gharib206.github.io/fa/work/gelimo/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/gelimo/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/gelimo/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/gelimo/" />
 </url>
 <url>
 <loc>https://gharib206.github.io/work/noor/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/noor/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/noor/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/noor/" />
+</url>
+<url>
+<loc>https://gharib206.github.io/fa/work/noor/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/noor/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/noor/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/noor/" />
 </url>
 <url>
 <loc>https://gharib206.github.io/work/isfahan-jam/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/isfahan-jam/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/isfahan-jam/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/isfahan-jam/" />
+</url>
+<url>
+<loc>https://gharib206.github.io/fa/work/isfahan-jam/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/isfahan-jam/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/isfahan-jam/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/isfahan-jam/" />
 </url>
 <url>
 <loc>https://gharib206.github.io/work/conceptual-startup/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/conceptual-startup/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/conceptual-startup/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/conceptual-startup/" />
+</url>
+<url>
+<loc>https://gharib206.github.io/fa/work/conceptual-startup/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/conceptual-startup/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/conceptual-startup/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/conceptual-startup/" />
 </url>
 <url>
 <loc>https://gharib206.github.io/work/workplace-innovation/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/workplace-innovation/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/workplace-innovation/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/workplace-innovation/" />
+</url>
+<url>
+<loc>https://gharib206.github.io/fa/work/workplace-innovation/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/workplace-innovation/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/workplace-innovation/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/workplace-innovation/" />
 </url>
 <url>
 <loc>https://gharib206.github.io/work/trajectory-quest/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/trajectory-quest/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/trajectory-quest/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/trajectory-quest/" />
+</url>
+<url>
+<loc>https://gharib206.github.io/fa/work/trajectory-quest/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/trajectory-quest/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/trajectory-quest/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/trajectory-quest/" />
 </url>
 <url>
 <loc>https://gharib206.github.io/work/apnita/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/apnita/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/apnita/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/apnita/" />
+</url>
+<url>
+<loc>https://gharib206.github.io/fa/work/apnita/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/apnita/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/apnita/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/apnita/" />
 </url>
 <url>
 <loc>https://gharib206.github.io/work/kino/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/kino/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/kino/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/kino/" />
+</url>
+<url>
+<loc>https://gharib206.github.io/fa/work/kino/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/kino/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/kino/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/kino/" />
 </url>
 <url>
 <loc>https://gharib206.github.io/work/adaptive-wheelchair/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/adaptive-wheelchair/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/adaptive-wheelchair/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/adaptive-wheelchair/" />
+</url>
+<url>
+<loc>https://gharib206.github.io/fa/work/adaptive-wheelchair/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/adaptive-wheelchair/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/adaptive-wheelchair/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/adaptive-wheelchair/" />
 </url>
 <url>
 <loc>https://gharib206.github.io/work/reebike/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/reebike/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/reebike/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/reebike/" />
+</url>
+<url>
+<loc>https://gharib206.github.io/fa/work/reebike/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/reebike/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/reebike/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/reebike/" />
 </url>
 <url>
 <loc>https://gharib206.github.io/work/gaming-mouse-design/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/gaming-mouse-design/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/gaming-mouse-design/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/gaming-mouse-design/" />
+</url>
+<url>
+<loc>https://gharib206.github.io/fa/work/gaming-mouse-design/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/gaming-mouse-design/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/gaming-mouse-design/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/gaming-mouse-design/" />
 </url>
 <url>
 <loc>https://gharib206.github.io/work/small-ideas/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/small-ideas/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/small-ideas/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/small-ideas/" />
+</url>
+<url>
+<loc>https://gharib206.github.io/fa/work/small-ideas/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/small-ideas/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/small-ideas/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/small-ideas/" />
 </url>
 <url>
 <loc>https://gharib206.github.io/work/sheener/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/sheener/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/sheener/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/sheener/" />
+</url>
+<url>
+<loc>https://gharib206.github.io/fa/work/sheener/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/sheener/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/sheener/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/sheener/" />
 </url>
 <url>
 <loc>https://gharib206.github.io/work/packaging-design/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/packaging-design/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/packaging-design/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/packaging-design/" />
+</url>
+<url>
+<loc>https://gharib206.github.io/fa/work/packaging-design/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/packaging-design/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/packaging-design/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/packaging-design/" />
 </url>
 <url>
 <loc>https://gharib206.github.io/work/logo-design/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/logo-design/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/logo-design/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/logo-design/" />
+</url>
+<url>
+<loc>https://gharib206.github.io/fa/work/logo-design/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/logo-design/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/logo-design/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/logo-design/" />
 </url>
 <url>
 <loc>https://gharib206.github.io/work/botmaker/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/botmaker/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/botmaker/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/botmaker/" />
+</url>
+<url>
+<loc>https://gharib206.github.io/fa/work/botmaker/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/botmaker/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/botmaker/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/botmaker/" />
 </url>
 <url>
 <loc>https://gharib206.github.io/work/botdesk/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/botdesk/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/botdesk/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/botdesk/" />
+</url>
+<url>
+<loc>https://gharib206.github.io/fa/work/botdesk/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/botdesk/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/botdesk/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/botdesk/" />
 </url>
 <url>
 <loc>https://gharib206.github.io/work/boks/anna-cheese-kiosk/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/boks/anna-cheese-kiosk/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/boks/anna-cheese-kiosk/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/boks/anna-cheese-kiosk/" />
+</url>
+<url>
+<loc>https://gharib206.github.io/fa/work/boks/anna-cheese-kiosk/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/boks/anna-cheese-kiosk/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/boks/anna-cheese-kiosk/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/boks/anna-cheese-kiosk/" />
 </url>
 <url>
 <loc>https://gharib206.github.io/work/boks/hyperstar-instant-reward/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/boks/hyperstar-instant-reward/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/boks/hyperstar-instant-reward/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/boks/hyperstar-instant-reward/" />
+</url>
+<url>
+<loc>https://gharib206.github.io/fa/work/boks/hyperstar-instant-reward/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/boks/hyperstar-instant-reward/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/boks/hyperstar-instant-reward/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/boks/hyperstar-instant-reward/" />
 </url>
 <url>
 <loc>https://gharib206.github.io/work/boks/ibshop-kiosk/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/boks/ibshop-kiosk/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/boks/ibshop-kiosk/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/boks/ibshop-kiosk/" />
+</url>
+<url>
+<loc>https://gharib206.github.io/fa/work/boks/ibshop-kiosk/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/boks/ibshop-kiosk/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/boks/ibshop-kiosk/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/boks/ibshop-kiosk/" />
 </url>
 <url>
 <loc>https://gharib206.github.io/work/boks/esalat-kiosk/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/boks/esalat-kiosk/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/boks/esalat-kiosk/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/boks/esalat-kiosk/" />
+</url>
+<url>
+<loc>https://gharib206.github.io/fa/work/boks/esalat-kiosk/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/boks/esalat-kiosk/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/boks/esalat-kiosk/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/boks/esalat-kiosk/" />
 </url>
 <url>
 <loc>https://gharib206.github.io/work/boks/narian-virtual-stand/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/boks/narian-virtual-stand/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/boks/narian-virtual-stand/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/boks/narian-virtual-stand/" />
+</url>
+<url>
+<loc>https://gharib206.github.io/fa/work/boks/narian-virtual-stand/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/boks/narian-virtual-stand/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/boks/narian-virtual-stand/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/boks/narian-virtual-stand/" />
 </url>
 <url>
 <loc>https://gharib206.github.io/work/boks/mrbilit-terminal-booth/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/boks/mrbilit-terminal-booth/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/boks/mrbilit-terminal-booth/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/boks/mrbilit-terminal-booth/" />
+</url>
+<url>
+<loc>https://gharib206.github.io/fa/work/boks/mrbilit-terminal-booth/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/boks/mrbilit-terminal-booth/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/boks/mrbilit-terminal-booth/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/boks/mrbilit-terminal-booth/" />
 </url>
 <url>
 <loc>https://gharib206.github.io/work/boks/skechers-free-kick/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/boks/skechers-free-kick/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/boks/skechers-free-kick/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/boks/skechers-free-kick/" />
+</url>
+<url>
+<loc>https://gharib206.github.io/fa/work/boks/skechers-free-kick/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/boks/skechers-free-kick/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/boks/skechers-free-kick/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/boks/skechers-free-kick/" />
 </url>
 <url>
 <loc>https://gharib206.github.io/work/boks/hafman-tea-kiosk/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/boks/hafman-tea-kiosk/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/boks/hafman-tea-kiosk/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/boks/hafman-tea-kiosk/" />
+</url>
+<url>
+<loc>https://gharib206.github.io/fa/work/boks/hafman-tea-kiosk/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/boks/hafman-tea-kiosk/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/boks/hafman-tea-kiosk/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/boks/hafman-tea-kiosk/" />
 </url>
 <url>
 <loc>https://gharib206.github.io/work/boks/roozaneh-milk-kiosk/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/boks/roozaneh-milk-kiosk/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/boks/roozaneh-milk-kiosk/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/boks/roozaneh-milk-kiosk/" />
+</url>
+<url>
+<loc>https://gharib206.github.io/fa/work/boks/roozaneh-milk-kiosk/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/boks/roozaneh-milk-kiosk/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/boks/roozaneh-milk-kiosk/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/boks/roozaneh-milk-kiosk/" />
 </url>
 <url>
 <loc>https://gharib206.github.io/work/boks/boks-modular-stands/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/boks/boks-modular-stands/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/boks/boks-modular-stands/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/boks/boks-modular-stands/" />
+</url>
+<url>
+<loc>https://gharib206.github.io/fa/work/boks/boks-modular-stands/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/boks/boks-modular-stands/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/boks/boks-modular-stands/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/boks/boks-modular-stands/" />
 </url>
 <url>
 <loc>https://gharib206.github.io/work/small-ideas/biometric-wall-planter/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/small-ideas/biometric-wall-planter/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/small-ideas/biometric-wall-planter/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/small-ideas/biometric-wall-planter/" />
+</url>
+<url>
+<loc>https://gharib206.github.io/fa/work/small-ideas/biometric-wall-planter/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/small-ideas/biometric-wall-planter/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/small-ideas/biometric-wall-planter/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/small-ideas/biometric-wall-planter/" />
 </url>
 <url>
 <loc>https://gharib206.github.io/work/small-ideas/floating-cube-pencil-sharpener/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/small-ideas/floating-cube-pencil-sharpener/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/small-ideas/floating-cube-pencil-sharpener/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/small-ideas/floating-cube-pencil-sharpener/" />
+</url>
+<url>
+<loc>https://gharib206.github.io/fa/work/small-ideas/floating-cube-pencil-sharpener/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/small-ideas/floating-cube-pencil-sharpener/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/small-ideas/floating-cube-pencil-sharpener/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/small-ideas/floating-cube-pencil-sharpener/" />
 </url>
 <url>
 <loc>https://gharib206.github.io/work/small-ideas/portable-massage-chair/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/small-ideas/portable-massage-chair/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/small-ideas/portable-massage-chair/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/small-ideas/portable-massage-chair/" />
+</url>
+<url>
+<loc>https://gharib206.github.io/fa/work/small-ideas/portable-massage-chair/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/small-ideas/portable-massage-chair/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/small-ideas/portable-massage-chair/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/small-ideas/portable-massage-chair/" />
 </url>
 <url>
 <loc>https://gharib206.github.io/work/small-ideas/hydraulic-ergonomic-mouse/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/small-ideas/hydraulic-ergonomic-mouse/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/small-ideas/hydraulic-ergonomic-mouse/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/small-ideas/hydraulic-ergonomic-mouse/" />
+</url>
+<url>
+<loc>https://gharib206.github.io/fa/work/small-ideas/hydraulic-ergonomic-mouse/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/small-ideas/hydraulic-ergonomic-mouse/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/small-ideas/hydraulic-ergonomic-mouse/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/small-ideas/hydraulic-ergonomic-mouse/" />
 </url>
 <url>
 <loc>https://gharib206.github.io/work/packaging-design/interactive-cd-packaging/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/packaging-design/interactive-cd-packaging/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/packaging-design/interactive-cd-packaging/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/packaging-design/interactive-cd-packaging/" />
+</url>
+<url>
+<loc>https://gharib206.github.io/fa/work/packaging-design/interactive-cd-packaging/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/packaging-design/interactive-cd-packaging/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/packaging-design/interactive-cd-packaging/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/packaging-design/interactive-cd-packaging/" />
 </url>
 <url>
 <loc>https://gharib206.github.io/work/packaging-design/lentil-dispensing-packaging/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/packaging-design/lentil-dispensing-packaging/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/packaging-design/lentil-dispensing-packaging/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/packaging-design/lentil-dispensing-packaging/" />
+</url>
+<url>
+<loc>https://gharib206.github.io/fa/work/packaging-design/lentil-dispensing-packaging/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/packaging-design/lentil-dispensing-packaging/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/packaging-design/lentil-dispensing-packaging/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/packaging-design/lentil-dispensing-packaging/" />
 </url>
 <url>
 <loc>https://gharib206.github.io/work/packaging-design/damavand-water-labels/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/packaging-design/damavand-water-labels/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/packaging-design/damavand-water-labels/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/packaging-design/damavand-water-labels/" />
+</url>
+<url>
+<loc>https://gharib206.github.io/fa/work/packaging-design/damavand-water-labels/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/packaging-design/damavand-water-labels/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/packaging-design/damavand-water-labels/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/packaging-design/damavand-water-labels/" />
 </url>
 <url>
 <loc>https://gharib206.github.io/work/packaging-design/shahrzad-dvd-box/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/packaging-design/shahrzad-dvd-box/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/packaging-design/shahrzad-dvd-box/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/packaging-design/shahrzad-dvd-box/" />
+</url>
+<url>
+<loc>https://gharib206.github.io/fa/work/packaging-design/shahrzad-dvd-box/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/packaging-design/shahrzad-dvd-box/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/packaging-design/shahrzad-dvd-box/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/packaging-design/shahrzad-dvd-box/" />
 </url>
 <url>
 <loc>https://gharib206.github.io/work/adaptive-wheelchair/hydraulic-positioning-wheelchair/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/adaptive-wheelchair/hydraulic-positioning-wheelchair/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/adaptive-wheelchair/hydraulic-positioning-wheelchair/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/adaptive-wheelchair/hydraulic-positioning-wheelchair/" />
+</url>
+<url>
+<loc>https://gharib206.github.io/fa/work/adaptive-wheelchair/hydraulic-positioning-wheelchair/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/adaptive-wheelchair/hydraulic-positioning-wheelchair/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/adaptive-wheelchair/hydraulic-positioning-wheelchair/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/adaptive-wheelchair/hydraulic-positioning-wheelchair/" />
 </url>
 <url>
 <loc>https://gharib206.github.io/work/adaptive-wheelchair/boccia-assistive-ramp/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/adaptive-wheelchair/boccia-assistive-ramp/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/adaptive-wheelchair/boccia-assistive-ramp/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/adaptive-wheelchair/boccia-assistive-ramp/" />
+</url>
+<url>
+<loc>https://gharib206.github.io/fa/work/adaptive-wheelchair/boccia-assistive-ramp/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://gharib206.github.io/work/adaptive-wheelchair/boccia-assistive-ramp/" />
+<xhtml:link rel="alternate" hreflang="fa" href="https://gharib206.github.io/fa/work/adaptive-wheelchair/boccia-assistive-ramp/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://gharib206.github.io/work/adaptive-wheelchair/boccia-assistive-ramp/" />
 </url>
 </urlset>
