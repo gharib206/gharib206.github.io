@@ -1,4 +1,5 @@
-:HL["/_next/static/chunks/74e1f0bfeb155faf.css","style"]
-:HL["/_next/static/chunks/24127d3d9613e344.css","style"]
+:HL["/_next/static/chunks/43420f8bc919017d.css","style"]
+:HL["/_next/static/chunks/f5bfa5782f400338.css","style"]
 :HL["/_next/static/chunks/8c3a78a5b843349a.css","style"]
-0:{"buildId":"MIR8NGhDjtvgEHdjIHIpQ","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"(en)","paramType":null,"paramKey":"(en)","hasRuntimePrefetch":false,"slots":{"children":{"name":"missing","paramType":null,"paramKey":"missing","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true}},"isRootLayout":false},"staleTime":300}
+:HL["/fonts/inter-latin-v21.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
+0:{"buildId":"_9Fk4RaaudE3Tx-FQqF2q","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"(en)","paramType":null,"paramKey":"(en)","hasRuntimePrefetch":false,"slots":{"children":{"name":"missing","paramType":null,"paramKey":"missing","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true}},"isRootLayout":false},"staleTime":300}
